@@ -922,6 +922,7 @@ span.highlight {
     .hero-content .title {
         font-size: 2.8rem;
     }
+<<<<<<< HEAD
 }
 
 /* =====================
@@ -1362,4 +1363,6 @@ span.highlight {
     .clg-cta-inner > i {
         font-size: 2rem;
     }
+=======
+>>>>>>> db71cfa5c7fd58a8dbb0175ff70b235b299d174c
 }
